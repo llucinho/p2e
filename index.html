@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Domestic P2E</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="nav">
+      <div class="brand">
+        <img src="logo.svg" alt="Domestic Capital logo" class="logo" />
+        <span>Domestic Capital</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#domestor">Domestor</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#auction">Auction</a></li>
+        <li><a href="#tokenomics">Tokenomics</a></li>
+      </ul>
+      <button class="cta">Launch App</button>
+    </nav>
+    <div class="hero-content">
+      <p class="hero-subtitle">"THIS GAME IS ADDICTIVE"</p>
+      <h1>Be your own <span class="highlight">capitalist</span></h1>
+      <h2>Hire Domestic Collectors.</h2>
+      <div class="balance-card">
+        <div>
+          <span class="balance-label">$DOMC BALANCE</span>
+          <p class="balance-value" id="domc-balance">$0.00</p>
+        </div>
+        <div class="balance-actions">
+          <button id="connect-wallet" class="secondary">Connect Wallet</button>
+          <button id="buy-domc" class="primary">Buy $DOMC</button>
+        </div>
+      </div>
+      <div class="hero-avatars" aria-hidden="true">
+        <div class="avatar-row">
+          <div class="avatar"></div>
+          <div class="avatar"></div>
+          <div class="avatar"></div>
+          <div class="avatar"></div>
+          <div class="avatar"></div>
+        </div>
+        <p>Domestic collectors from every neighbourhood.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" id="domestor">
+      <div class="panel-header">
+        <div>
+          <h3 class="panel-title">Domestor</h3>
+          <p class="panel-subtitle">Griskaanovka</p>
+        </div>
+        <div class="panel-controls">
+          <label for="auto-lock" class="toggle">
+            <input id="auto-lock" type="checkbox" checked />
+            <span>Auto lock</span>
+          </label>
+          <label for="auto-pay" class="toggle">
+            <input id="auto-pay" type="checkbox" />
+            <span>Auto pay</span>
+          </label>
+          <button class="primary" id="view-pool">View pool</button>
+        </div>
+      </div>
+      <div class="filters">
+        <label>
+          Sort by
+          <select id="worker-sort">
+            <option value="rarity">Rarity</option>
+            <option value="salary">Salary</option>
+            <option value="efficiency">Efficiency</option>
+          </select>
+        </label>
+        <label class="search">
+          <input id="worker-search" type="search" placeholder="Search worker" />
+        </label>
+      </div>
+      <div id="worker-grid" class="card-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="panel" id="shop">
+      <div class="panel-header">
+        <div>
+          <h3 class="panel-title">Shop</h3>
+          <p class="panel-subtitle">Recruit new collectors for your empire.</p>
+        </div>
+        <div class="rarity-chances">
+          <div class="chance common">70% Common</div>
+          <div class="chance rare">20% Rare</div>
+          <div class="chance epic">9% Epic</div>
+          <div class="chance legendary">1% Legendary</div>
+        </div>
+      </div>
+      <div class="shop-grid" id="shop-grid"></div>
+    </section>
+
+    <section class="panel" id="auction">
+      <div class="panel-header">
+        <div>
+          <h3 class="panel-title">Auction</h3>
+          <p class="panel-subtitle">Bid on hand-picked collectors from the black market.</p>
+        </div>
+        <div class="filters">
+          <label>
+            Sort by
+            <select id="auction-sort">
+              <option value="time">Time left</option>
+              <option value="salary">Salary</option>
+              <option value="rarity">Rarity</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="auction-list" class="auction-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="rewards" id="rewards">
+      <div class="reward-card">
+        <h3>Reward Pool</h3>
+        <p class="countdown" id="reward-countdown">Loading…</p>
+        <div class="reward-balance">
+          <span>Balance</span>
+          <strong id="reward-balance">2,843,568 DOMC</strong>
+          <span class="usd-value" id="reward-value">$42,985</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <button class="primary">Claim rewards</button>
+      </div>
+    </section>
+
+    <section class="tokenomics" id="tokenomics">
+      <h3>Tokenomics</h3>
+      <div class="tokenomics-grid">
+        <article>
+          <h4>Liquidity Pool</h4>
+          <p>51% of every $DOMC transaction feeds the liquidity moat securing the domestic economy.</p>
+        </article>
+        <article>
+          <h4>Reward Pool</h4>
+          <p>39% flows back to the hardest-working players every week, based on domestic points earned.</p>
+        </article>
+        <article>
+          <h4>Development</h4>
+          <p>10% keeps the syndicate growing with continuous updates, marketing, and audits.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="how-to-play" id="how-to-play">
+      <h3>How to play?</h3>
+      <div class="steps">
+        <div class="step">
+          <span class="step-number">1</span>
+          <h4>Buy Token</h4>
+          <p>Head over to Pancakeswap and trade your BNB for $DOMC tokens.</p>
+        </div>
+        <div class="step">
+          <span class="step-number">2</span>
+          <h4>Earn Domestic Points</h4>
+          <p>Assign your collectors to neighbourhoods and grind domestic points in daily missions.</p>
+        </div>
+        <div class="step">
+          <span class="step-number">3</span>
+          <h4>Receive Rewards</h4>
+          <p>Rewards drop every Sunday based on your share of the weekly domestic points.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="roadmap" id="roadmap">
+      <h3>Roadmap</h3>
+      <div class="timeline">
+        <div class="milestone">
+          <h4>Q2 2024</h4>
+          <p>Launch beta, whitelist the founding collectors, and seed the reward pool.</p>
+        </div>
+        <div class="milestone">
+          <h4>Q3 2024</h4>
+          <p>Roll out PvP raids, social leaderboards, and multi-wallet squads.</p>
+        </div>
+        <div class="milestone">
+          <h4>Q4 2024</h4>
+          <p>Introduce cross-chain staking, mobile companion app, and augmented reality missions.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Domestic Capital. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Docs</a>
+      <a href="#">Whitepaper</a>
+      <a href="#">Audit</a>
+    </div>
+  </footer>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>

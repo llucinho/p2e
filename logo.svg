@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Domestic Capital logo</title>
+  <desc id="logoDesc">Circular emblem with stylised letter D</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff2d5" />
+      <stop offset="45%" stop-color="#ffb347" />
+      <stop offset="100%" stop-color="#f76b1c" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffc36f" />
+      <stop offset="100%" stop-color="#ff8b00" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#bg)" />
+  <path d="M23 15h10.5c9.5 0 15.5 6.1 15.5 16 0 9.8-6 18-16.4 18H23z" fill="#1b0b00" opacity="0.15" />
+  <path d="M18 16h12c9.5 0 15 5.5 15 15.5S39.5 47 30 47H18z" fill="none" stroke="#1b0b00" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M22 20h8c6.6 0 10.4 3.5 10.4 10.6 0 6.9-4.2 11.4-10.7 11.4H22z" fill="url(#accent)" />
+  <circle cx="22" cy="20" r="3" fill="#1b0b00" />
+</svg>
